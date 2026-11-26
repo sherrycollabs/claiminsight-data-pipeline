@@ -17,7 +17,7 @@ from pyspark.sql import functions as F
 
 # ---- WHERE things live (catalog = building, schema = floor) ----
 CATALOG = "workspace"
-SCHEMA = "claimsinsight_v1"
+SCHEMA = "claiminsight"
 
 RAW_VOLUME = f"/Volumes/{CATALOG}/{SCHEMA}/raw_files"        # original CSVs (uploaded by hand)
 LANDING_VOLUME = f"/Volumes/{CATALOG}/{SCHEMA}/mvp2_landing"  # new batches for MVP2 arrive here
